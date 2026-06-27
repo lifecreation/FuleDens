@@ -1,11 +1,11 @@
 {
   "name": "FuleDens",
   "short_name": "FuleDens",
-  "id": "/MeraPaise/",
-  "start_url": "/MeraPaise/",
-  "scope": "/MeraPaise/",
+  "id": "/FuleDens/",
+  "start_url": "index.html",
+  "scope": "/FuleDens/",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#010413",
   "theme_color": "#000000",
   "icons": [
     {
